@@ -296,3 +296,17 @@ This project is licensed under the **Creative Commons Zero v1.0 Universal** (CC0
 Explore the interactive database documentation, prediction guides, and sports analytics project ideas at:
 [mominullptr.github.io/FIFA-World-Cup-2026-Dataset/](https://mominullptr.github.io/FIFA-World-Cup-2026-Dataset/)
 
+---
+
+## 🎓 Applied Data Engineering & Reporting
+This fork includes an applied portfolio extension inspired by the **[Reporting in SQL](https://datacamp.com)** curriculum on DataCamp. Custom window functions, analytical partitions, and dynamic dashboards have been compiled inside `linkedin_post.md` and `generate_dashboard_report.py`.
+
+
+### ⚙️ Local Git Configuration (Handling Binary Modifictions)
+Since running `generate_sqlite.py` completely rebuilds the internal SQLite binary logging metrics, Git will flag the `.db` file as locally modified. To prevent accidentally staging and pushing heavy database binaries to GitHub, execute the following optimization command in your terminal:
+
+```bash
+git update-index --assume-unchanged sqlite_fifa_world_cup_2026.db
+```
+
+*To reverse this setting later and allow tracking again, run: `git update-index --no-assume-unchanged sqlite_fifa_world_cup_2026.db`*
