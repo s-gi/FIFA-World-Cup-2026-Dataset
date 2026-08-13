@@ -48,3 +48,5 @@ schema_relationships.md
 # Allow robots.txt even though *.txt is ignored
 !robots.txt
 !docs/robots.txt
+__pycache__/
+*.pyc

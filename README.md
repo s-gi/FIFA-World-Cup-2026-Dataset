@@ -260,9 +260,16 @@ erDiagram
 ## 🛠️ Installation & Usage
 
 To generate the initial CSV dataset or regenerate it back to its default start state:
-```bash
+
 python generate_dataset.py
-```
+
+> **Note (this fork):** `parsed_players.json` — required by this script but not
+> tracked upstream — has been restored from git history (commit `b3a31fa8`) so
+> the script runs without crashing. It predates several later corrections to
+> `squads_and_players.csv` (authentic Transfermarkt market values, added
+> birth-date/height/goals fields). A full regeneration from this file will
+> overwrite current data with that stale snapshot — fine for testing script
+> logic, not recommended as a source of authoritative output.
 
 ### Daily Match Updates
 As matches conclude every day, you can update the datasets interactively. The script will guide you step-by-step to record final scores, xG, and select players for goals, cards, and VAR reviews:
@@ -275,6 +282,12 @@ For researchers and SQL query design, you can package all normalized CSV files i
 ```bash
 python generate_sqlite.py
 ```
+> **Note:** Running this regenerates the `.db` binary, which Git will then flag as
+> locally modified. To avoid accidentally staging/pushing the rebuilt binary:
+> ```bash
+> git update-index --assume-unchanged sqlite_fifa_world_cup_2026.db
+> ```
+> Reverse later with: `git update-index --no-assume-unchanged sqlite_fifa_world_cup_2026.db`
 
 ---
 
@@ -308,14 +321,16 @@ Explore the interactive database documentation, prediction guides, and sports an
 ---
 
 ## 🎓 Applied Data Engineering & Reporting
-This fork includes an applied portfolio extension inspired by the **[Reporting in SQL](https://datacamp.com)** curriculum on DataCamp. Custom window functions, analytical partitions, and dynamic dashboards have been compiled inside `linkedin_post.md` and `generate_dashboard_report.py`.
+This fork includes an applied portfolio extension inspired by the [Reporting in SQL](https://datacamp.com)
+curriculum on DataCamp — window functions, partitioned rankings, CTEs, and a reconciliation
+test suite that caught real data-staleness issues in the underlying tables.
 
+📂 **[portfolio/sql_reporting/](portfolio/sql_reporting/)**
+- `queries/` — standalone `.sql` files for each analytical view
+- `tests/` — pytest suite validating query correctness and cross-checking data sources
+- `generate_dashboard_report.py` — runs all views, generates the chart below
+- `linkedin_post.md` — the write-up
 
-### ⚙️ Local Git Configuration (Handling Binary Modifictions)
-Since running `generate_sqlite.py` completely rebuilds the internal SQLite binary logging metrics, Git will flag the `.db` file as locally modified. To prevent accidentally staging and pushing heavy database binaries to GitHub, execute the following optimization command in your terminal:
-
-```bash
-git update-index --assume-unchanged sqlite_fifa_world_cup_2026.db
-```
-
-*To reverse this setting later and allow tracking again, run: `git update-index --no-assume-unchanged sqlite_fifa_world_cup_2026.db`*
+<p align="center">
+    <img src="portfolio/sql_reporting/world_cup_goals_dashboard.png" width="95%" alt="Regional Goals Share Dashboard">
+</p>

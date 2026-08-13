@@ -284,7 +284,11 @@ if os.path.exists(json_path):
     with open(json_path, "r", encoding="utf-8") as f:
         parsed_players_data = json.load(f)
 else:
-    parsed_players_data = []
+    raise FileNotFoundError(
+        "parsed_players.json not found — required to regenerate player rosters. "
+        "This file isn't tracked in git; see README/scratch/ for how to produce it, "
+        "or avoid running generate_dataset.py from scratch."
+    )
 
 # Group parsed players by team_id
 players_by_team = {}
