@@ -1,749 +1,750 @@
 [
   {
-    "group": "Group A",
-    "date": "June 11, 2026",
+    "match_id": 1,
     "home_team": "Mexico",
     "away_team": "South Africa",
-    "score": "2–0",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Quiñones",
+        "scorer": "Julián Andrés Quinones",
         "minute": "9'",
-        "assist": "Erik Lira"
+        "assist": "Erik Antonio Lira"
       },
       {
-        "scorer": "Jiménez",
+        "scorer": "Raúl Alonso Jimenez",
         "minute": "67'",
-        "assist": "Roberto Alvarado"
+        "assist": "Roberto Carlos Alvarado"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group A",
-    "date": "June 11, 2026",
+    "match_id": 2,
     "home_team": "South Korea",
-    "away_team": "Czech Republic",
-    "score": "2–1",
+    "away_team": "Czechia",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Hwang In-beom",
+        "scorer": "Inbeom Hwang",
         "minute": "67'",
-        "assist": "Lee Kang-in"
+        "assist": "Kangin Lee"
       },
       {
-        "scorer": "Oh Hyeon-gyu",
+        "scorer": "Hyeongyu Oh",
         "minute": "80'",
-        "assist": "Hwang In-beom"
+        "assist": "Inbeom Hwang"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Krejčí",
+        "scorer": "Ladislav Krejci",
         "minute": "59'",
         "assist": "Vladimír Coufal"
       }
     ]
   },
   {
-    "group": "Group A",
-    "date": "June 18, 2026",
-    "home_team": "Czech Republic",
-    "away_team": "South Africa",
-    "score": "1–1",
-    "home_goals": [
-      {
-        "scorer": "Sadílek",
-        "minute": "6'",
-        "assist": "Aleksandr Sojka"
-      }
-    ],
-    "away_goals": [
-      {
-        "scorer": "Mokoena",
-        "minute": "83' (pen.)"
-      }
-    ]
-  },
-  {
-    "group": "Group A",
-    "date": "June 18, 2026",
-    "home_team": "Mexico",
-    "away_team": "South Korea",
-    "score": "1–0",
-    "home_goals": [
-      {
-        "scorer": "Romo",
-        "minute": "50'"
-      }
-    ],
-    "away_goals": []
-  },
-  {
-    "group": "Group B",
-    "date": "June 12, 2026",
+    "match_id": 3,
     "home_team": "Canada",
     "away_team": "Bosnia and Herzegovina",
-    "score": "1–1",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Larin",
+        "scorer": "Cyle Christopher Larin",
         "minute": "78'",
-        "assist": "Promise David"
+        "assist": "Promise Oluwatobi Emmanuel David"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Lukić",
+        "scorer": "Jovo Lukic",
         "minute": "21'",
-        "assist": "Sead Kolašinac"
+        "assist": "Sead Kolasinac"
       }
     ]
   },
   {
-    "group": "Group B",
-    "date": "June 13, 2026",
+    "match_id": 4,
+    "home_team": "USA",
+    "away_team": "Paraguay",
+    "home_score": 4,
+    "away_score": 1,
+    "home_goals": [
+      {
+        "scorer": "Matthew Charles Turner",
+        "minute": "7'"
+      },
+      {
+        "scorer": "Folarin Jolaoluwa Balogun",
+        "minute": "31'",
+        "assist": "Christian Mate Pulisic"
+      },
+      {
+        "scorer": "Folarin Jolaoluwa Balogun",
+        "minute": "45'",
+        "assist": "Malik Leon Tillman"
+      },
+      {
+        "scorer": "Giovanni Alejandro Reyna",
+        "minute": "90'",
+        "assist": "Alexander Michael Freeman"
+      }
+    ],
+    "away_goals": [
+      {
+        "scorer": "Mauricio Mauricio",
+        "minute": "73'",
+        "assist": "Julio Cesar Enciso"
+      }
+    ]
+  },
+  {
+    "match_id": 5,
     "home_team": "Qatar",
     "away_team": "Switzerland",
-    "score": "1–1",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Muheim",
-        "minute": "90+4' (o.g.)"
+        "scorer": "Ibrahim Mahmoud Abunada",
+        "minute": "90'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Embolo",
-        "minute": "17' (pen.)"
+        "scorer": "Breel Donald Embolo",
+        "minute": "17'"
       }
     ]
   },
   {
-    "group": "Group B",
-    "date": "June 18, 2026",
-    "home_team": "Switzerland",
-    "away_team": "Bosnia and Herzegovina",
-    "score": "4–1",
-    "home_goals": [
-      {
-        "scorer": "Manzambi",
-        "minute": "74'",
-        "assist": "Granit Xhaka"
-      },
-      {
-        "scorer": "Manzambi",
-        "minute": "90'",
-        "assist": "Ruben Vargas"
-      },
-      {
-        "scorer": "Vargas",
-        "minute": "84'",
-        "assist": "Breel Embolo"
-      },
-      {
-        "scorer": "Xhaka",
-        "minute": "90+7' (pen.)"
-      }
-    ],
-    "away_goals": [
-      {
-        "scorer": "Mahmić",
-        "minute": "90+3'"
-      }
-    ]
-  },
-  {
-    "group": "Group B",
-    "date": "June 18, 2026",
-    "home_team": "Canada",
-    "away_team": "Qatar",
-    "score": "6–0",
-    "home_goals": [
-      {
-        "scorer": "Larin",
-        "minute": "16'"
-      },
-      {
-        "scorer": "J. David",
-        "minute": "29'"
-      },
-      {
-        "scorer": "J. David",
-        "minute": "45+3'"
-      },
-      {
-        "scorer": "J. David",
-        "minute": "90+2'",
-        "assist": "Nathan Saliba"
-      },
-      {
-        "scorer": "Saliba",
-        "minute": "64'"
-      },
-      {
-        "scorer": "Manai",
-        "minute": "75' (o.g.)"
-      }
-    ],
-    "away_goals": []
-  },
-  {
-    "group": "Group C",
-    "date": "June 13, 2026",
+    "match_id": 6,
     "home_team": "Brazil",
     "away_team": "Morocco",
-    "score": "1–1",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Vinícius",
+        "scorer": "José Vinicius",
         "minute": "32'",
-        "assist": "Bruno Guimarães"
+        "assist": "GUIMARAESBruno Bruno"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Saibari",
+        "scorer": "Ismael Saibari",
         "minute": "21'",
         "assist": "Brahim Diaz"
       }
     ]
   },
   {
-    "group": "Group C",
-    "date": "June 13, 2026",
+    "match_id": 7,
     "home_team": "Haiti",
     "away_team": "Scotland",
-    "score": "0–1",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "McGinn",
+        "scorer": "Mc",
         "minute": "28'"
       }
     ]
   },
   {
-    "group": "Group D",
-    "date": "June 12, 2026",
-    "home_team": "United States",
-    "away_team": "Paraguay",
-    "score": "4–1",
-    "home_goals": [
-      {
-        "scorer": "Bobadilla",
-        "minute": "7' (o.g.)"
-      },
-      {
-        "scorer": "Balogun",
-        "minute": "31'",
-        "assist": "Christian Pulisic"
-      },
-      {
-        "scorer": "Balogun",
-        "minute": "45+5'",
-        "assist": "Malik Tillman"
-      },
-      {
-        "scorer": "Reyna",
-        "minute": "90+8'",
-        "assist": "Alexander Freeman"
-      }
-    ],
-    "away_goals": [
-      {
-        "scorer": "Maurício",
-        "minute": "73'",
-        "assist": "Julio Enciso"
-      }
-    ]
-  },
-  {
-    "group": "Group D",
-    "date": "June 13, 2026",
+    "match_id": 8,
     "home_team": "Australia",
-    "away_team": "Turkey",
-    "score": "2–0",
+    "away_team": "Türkiye",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Irankunda",
+        "scorer": "Nestory Irankunda",
         "minute": "27'",
-        "assist": "Paul Okon-Engstler"
+        "assist": "Paul Michael Junior Okon-Engstler"
       },
       {
-        "scorer": "Metcalfe",
+        "scorer": "Connor Isaac Metcalfe",
         "minute": "75'"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group E",
-    "date": "June 14, 2026",
+    "match_id": 9,
     "home_team": "Germany",
     "away_team": "Curaçao",
-    "score": "7–1",
+    "home_score": 7,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Nmecha",
+        "scorer": "Felix Kalu Nmecha",
         "minute": "6'",
-        "assist": "Florian Wirtz"
+        "assist": "Florian Richard Wirtz"
       },
       {
-        "scorer": "Schlotterbeck",
+        "scorer": "Nico Cédric Schlotterbeck",
         "minute": "38'",
-        "assist": "Nathaniel Brown"
+        "assist": "Nathaniel Christopher Brown"
       },
       {
-        "scorer": "Havertz",
-        "minute": "45+5' (pen.)"
+        "scorer": "Kai Lukas Havertz",
+        "minute": "45'"
       },
       {
-        "scorer": "Musiala",
+        "scorer": "Jamal Musiala",
         "minute": "47'",
-        "assist": "Joshua Kimmich"
+        "assist": "Joshua Walter Kimmich"
       },
       {
-        "scorer": "Brown",
+        "scorer": "Nathaniel Christopher Brown",
         "minute": "68'",
         "assist": "Deniz Undav"
       },
       {
-        "scorer": "Undav",
+        "scorer": "Deniz Undav",
         "minute": "78'",
-        "assist": "Joshua Kimmich"
+        "assist": "Joshua Walter Kimmich"
       },
       {
-        "scorer": "Havertz",
+        "scorer": "Kai Lukas Havertz",
         "minute": "88'",
         "assist": "Deniz Undav"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Comenencia",
+        "scorer": "Livano Shyron Liomar Comenencia",
         "minute": "21'"
       }
     ]
   },
   {
-    "group": "Group E",
-    "date": "June 14, 2026",
-    "home_team": "Ivory Coast",
-    "away_team": "Ecuador",
-    "score": "1–0",
-    "home_goals": [
-      {
-        "scorer": "Diallo",
-        "minute": "90'",
-        "assist": "Wilfried Singo"
-      }
-    ],
-    "away_goals": []
-  },
-  {
-    "group": "Group F",
-    "date": "June 14, 2026",
+    "match_id": 10,
     "home_team": "Netherlands",
     "away_team": "Japan",
-    "score": "2–2",
+    "home_score": 2,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Van Dijk",
+        "scorer": "Virgil Van Dijk",
         "minute": "50'",
-        "assist": "Ryan Gravenberch"
+        "assist": "Ryan Jiro Gravenberch"
       },
       {
-        "scorer": "Summerville",
+        "scorer": "Crysencio Jilbert Sylverio Cir Summerville",
         "minute": "64'",
-        "assist": "Ryan Gravenberch"
+        "assist": "Ryan Jiro Gravenberch"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Nakamura",
+        "scorer": "Keito Nakamura",
         "minute": "57'",
         "assist": "Takefusa Kubo"
       },
       {
-        "scorer": "Kamada",
+        "scorer": "Daichi Kamada",
         "minute": "88'",
         "assist": "Koki Ogawa"
       }
     ]
   },
   {
-    "group": "Group F",
-    "date": "June 14, 2026",
-    "home_team": "Sweden",
-    "away_team": "Tunisia",
-    "score": "5–1",
+    "match_id": 11,
+    "home_team": "Côte d'Ivoire",
+    "away_team": "Ecuador",
+    "home_score": 1,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Ayari",
+        "scorer": "Amad Diallo",
+        "minute": "90'",
+        "assist": "Wilfried Stephane Singo"
+      }
+    ],
+    "away_goals": []
+  },
+  {
+    "match_id": 12,
+    "home_team": "Sweden",
+    "away_team": "Tunisia",
+    "home_score": 5,
+    "away_score": 1,
+    "home_goals": [
+      {
+        "scorer": "Yasin Ayari",
         "minute": "7'"
       },
       {
-        "scorer": "Ayari",
-        "minute": "90+6'",
-        "assist": "Lucas Bergvall"
-      },
-      {
-        "scorer": "Isak",
+        "scorer": "Alexander Isak",
         "minute": "30'",
-        "assist": "Viktor Gyökeres"
+        "assist": "Viktor Einar Gyokeres"
       },
       {
-        "scorer": "Gyökeres",
+        "scorer": "Viktor Einar Gyokeres",
         "minute": "59'",
         "assist": "Alexander Isak"
       },
       {
-        "scorer": "Svanberg",
+        "scorer": "Mattias Olof Svanberg",
         "minute": "84'",
         "assist": "Alexander Isak"
+      },
+      {
+        "scorer": "Yasin Ayari",
+        "minute": "90'",
+        "assist": "Lucas Erik Holger Bergvall"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Rekik",
+        "scorer": "Omar Rekik",
         "minute": "43'",
         "assist": "Hannibal Mejbri"
       }
     ]
   },
   {
-    "group": "Group G",
-    "date": "June 15, 2026",
+    "match_id": 13,
+    "home_team": "Spain",
+    "away_team": "Cabo Verde",
+    "home_score": 0,
+    "away_score": 0,
+    "home_goals": [],
+    "away_goals": []
+  },
+  {
+    "match_id": 14,
     "home_team": "Belgium",
     "away_team": "Egypt",
-    "score": "1–1",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Hany",
-        "minute": "66' (o.g.)"
+        "scorer": "Thibaut Nicolas Courtois",
+        "minute": "66'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Ashour",
+        "scorer": "Ashour Metwaly Emam",
         "minute": "19'",
-        "assist": "Mohamed Salah"
+        "assist": "Hamed Mahrous Mohamed Salah"
       }
     ]
   },
   {
-    "group": "Group G",
-    "date": "June 15, 2026",
-    "home_team": "Iran",
-    "away_team": "New Zealand",
-    "score": "2–2",
+    "match_id": 15,
+    "home_team": "Saudi Arabia",
+    "away_team": "Uruguay",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Rezaeian",
+        "scorer": "Ali Abdulelah Alamri",
+        "minute": "41'"
+      }
+    ],
+    "away_goals": [
+      {
+        "scorer": "Maximiliano Javier Araujo",
+        "minute": "80'"
+      }
+    ]
+  },
+  {
+    "match_id": 16,
+    "home_team": "IR Iran",
+    "away_team": "New Zealand",
+    "home_score": 2,
+    "away_score": 2,
+    "home_goals": [
+      {
+        "scorer": "Ramin Rezaeian",
         "minute": "32'"
       },
       {
-        "scorer": "Mohebi",
+        "scorer": "Mohammad Mohebbi",
         "minute": "64'",
         "assist": "Ramin Rezaeian"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Just",
+        "scorer": "Elijah Henry Just",
         "minute": "7'",
-        "assist": "Chris Wood"
+        "assist": "Christopher Grant Wood"
       },
       {
-        "scorer": "Just",
+        "scorer": "Elijah Henry Just",
         "minute": "54'",
-        "assist": "Chris Wood"
+        "assist": "Christopher Grant Wood"
       }
     ]
   },
   {
-    "group": "Group H",
-    "date": "June 15, 2026",
-    "home_team": "Spain",
-    "away_team": "Cape Verde",
-    "score": "0–0",
-    "home_goals": [],
-    "away_goals": []
-  },
-  {
-    "group": "Group H",
-    "date": "June 15, 2026",
-    "home_team": "Saudi Arabia",
-    "away_team": "Uruguay",
-    "score": "1–1",
-    "home_goals": [
-      {
-        "scorer": "Al-Amri",
-        "minute": "41'"
-      }
-    ],
-    "away_goals": [
-      {
-        "scorer": "M. Araújo",
-        "minute": "80'"
-      }
-    ]
-  },
-  {
-    "group": "Group I",
-    "date": "June 16, 2026",
+    "match_id": 17,
     "home_team": "France",
     "away_team": "Senegal",
-    "score": "3–1",
+    "home_score": 3,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Mbappé",
+        "scorer": "Kylian Mbappe",
         "minute": "66'",
-        "assist": "Michael Olise"
+        "assist": "Michael Akpovie Olise"
       },
       {
-        "scorer": "Barcola",
+        "scorer": "Bradley Jean-Manuel Essolisa Barcola",
         "minute": "82'",
-        "assist": "Adrien Rabiot"
+        "assist": "Adrien Thibault Marie Rabiot"
       },
       {
-        "scorer": "Mbappé",
-        "minute": "90+6'",
-        "assist": "Michael Olise"
+        "scorer": "Kylian Mbappe",
+        "minute": "90'",
+        "assist": "Michael Akpovie Olise"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Mbaye",
-        "minute": "90+5'",
-        "assist": "Iliman Ndiaye"
+        "scorer": "Ibrahim Mbaye",
+        "minute": "90'",
+        "assist": "Iliman Cheikh Baroy Ndiaye"
       }
     ]
   },
   {
-    "group": "Group I",
-    "date": "June 16, 2026",
+    "match_id": 18,
     "home_team": "Iraq",
     "away_team": "Norway",
-    "score": "1–4",
+    "home_score": 1,
+    "away_score": 4,
     "home_goals": [
       {
-        "scorer": "Hussein",
+        "scorer": "Hussein Ghadhban Aymen",
         "minute": "39'",
-        "assist": "Amir Al Ammari"
+        "assist": "Fouad Aboud Amir Alammari"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Haaland",
+        "scorer": "Erling Braut Haaland",
         "minute": "29'",
-        "assist": "David Møller Wolfe"
+        "assist": "David Møller Moller Wolfe"
       },
       {
-        "scorer": "Haaland",
+        "scorer": "Erling Braut Haaland",
         "minute": "43'"
       },
       {
-        "scorer": "Østigård",
+        "scorer": "Leo Skiri Ostigard",
         "minute": "76'",
-        "assist": "Martin Ødegaard"
+        "assist": "Martín Odegaard"
       },
       {
-        "scorer": "Hussein",
-        "minute": "90+6' (o.g.)"
+        "scorer": "Ørjan Haskjold Nyland",
+        "minute": "90'"
       }
     ]
   },
   {
-    "group": "Group J",
-    "date": "June 16, 2026",
+    "match_id": 19,
     "home_team": "Argentina",
     "away_team": "Algeria",
-    "score": "3–0",
+    "home_score": 3,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Messi",
+        "scorer": "Lionel Andrés Messi",
         "minute": "17'",
-        "assist": "Rodrigo De Paul"
+        "assist": "Rodrigo Javier De Paul"
       },
       {
-        "scorer": "Messi",
+        "scorer": "Lionel Andrés Messi",
         "minute": "60'"
       },
       {
-        "scorer": "Messi",
+        "scorer": "Lionel Andrés Messi",
         "minute": "76'",
-        "assist": "Nico González"
+        "assist": "Nicolas Ivan Gonzalez"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group J",
-    "date": "June 16, 2026",
+    "match_id": 20,
     "home_team": "Austria",
     "away_team": "Jordan",
-    "score": "3–1",
+    "home_score": 3,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Schmid",
+        "scorer": "Romano Schmid",
         "minute": "20'",
         "assist": "Xaver Schlager"
       },
       {
-        "scorer": "Al-Arab",
-        "minute": "76' (o.g.)"
+        "scorer": "Alexander Schlager",
+        "minute": "76'"
       },
       {
-        "scorer": "Arnautović",
-        "minute": "90+12' (pen.)"
+        "scorer": "Marko Arnautovic",
+        "minute": "90'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Olwan",
+        "scorer": "Iyad Ali Ali Olwan",
         "minute": "50'",
-        "assist": "Noor Al Rawabdeh"
+        "assist": "Mahmoud Ali Noor Alrawabdeh"
       }
     ]
   },
   {
-    "group": "Group K",
-    "date": "June 17, 2026",
+    "match_id": 21,
     "home_team": "Portugal",
-    "away_team": "DR Congo",
-    "score": "1–1",
+    "away_team": "Congo DR",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "João Neves",
+        "scorer": "Pedro Joao Neves",
         "minute": "6'",
-        "assist": "Pedro Neto"
+        "assist": "Pedro Pedro Neto"
       }
     ],
     "away_goals": [
       {
         "scorer": "Yoane Wissa",
-        "minute": "45+5'",
-        "assist": "Arthur Masuaku"
+        "minute": "45'",
+        "assist": "Arthur Fuka Masuaku"
       }
     ]
   },
   {
-    "group": "Group K",
-    "date": "June 17, 2026",
-    "home_team": "Uzbekistan",
-    "away_team": "Colombia",
-    "score": "1–3",
+    "match_id": 22,
+    "home_team": "England",
+    "away_team": "Croatia",
+    "home_score": 4,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Fayzullaev",
+        "scorer": "Harry Edward Kane",
+        "minute": "12'"
+      },
+      {
+        "scorer": "Harry Edward Kane",
+        "minute": "42'",
+        "assist": "Declan Rice"
+      },
+      {
+        "scorer": "Jude Victor William Bellingham",
+        "minute": "47'",
+        "assist": "Elliot Junior Anderson"
+      },
+      {
+        "scorer": "Marcus Rashford",
+        "minute": "85'",
+        "assist": "Bukayo Ayoyinka Saka"
+      }
+    ],
+    "away_goals": [
+      {
+        "scorer": "Martin Baturina",
+        "minute": "36'",
+        "assist": "Petar Sucic"
+      },
+      {
+        "scorer": "Petar Musa",
+        "minute": "45'",
+        "assist": "Ivan Perisic"
+      }
+    ]
+  },
+  {
+    "match_id": 23,
+    "home_team": "Ghana",
+    "away_team": "Panama",
+    "home_score": 1,
+    "away_score": 0,
+    "home_goals": [
+      {
+        "scorer": "Caleb Marfo Yirenkyi",
+        "minute": "90'",
+        "assist": "Antoine Serlom Semenyo"
+      }
+    ],
+    "away_goals": []
+  },
+  {
+    "match_id": 24,
+    "home_team": "Uzbekistan",
+    "away_team": "Colombia",
+    "home_score": 1,
+    "away_score": 3,
+    "home_goals": [
+      {
+        "scorer": "Abbosbek Fayzullaev",
         "minute": "60'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Muñoz",
+        "scorer": "Daniel Munoz",
         "minute": "40'",
-        "assist": "Luis Díaz"
+        "assist": "Luis Fernando Diaz"
       },
       {
-        "scorer": "Díaz",
+        "scorer": "Luis Fernando Diaz",
         "minute": "65'",
         "assist": "Gustavo Adolfo Puerta"
       },
       {
-        "scorer": "Campaz",
-        "minute": "90+9'",
-        "assist": "Cucho Hernández"
+        "scorer": "Jaminton Leandro Campaz",
+        "minute": "90'",
+        "assist": "Juan Camilo Hernandez"
       }
     ]
   },
   {
-    "group": "Group L",
-    "date": "June 17, 2026",
-    "home_team": "England",
-    "away_team": "Croatia",
-    "score": "4–2",
+    "match_id": 25,
+    "home_team": "Mexico",
+    "away_team": "South Korea",
+    "home_score": 1,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Kane",
-        "minute": "12' (pen.)"
-      },
+        "scorer": "Luis Francisco Romo",
+        "minute": "50'"
+      }
+    ],
+    "away_goals": []
+  },
+  {
+    "match_id": 26,
+    "home_team": "Czechia",
+    "away_team": "South Africa",
+    "home_score": 1,
+    "away_score": 1,
+    "home_goals": [
       {
-        "scorer": "Kane",
-        "minute": "42'",
-        "assist": "Declan Rice"
-      },
-      {
-        "scorer": "Bellingham",
-        "minute": "47'",
-        "assist": "Elliot Anderson"
-      },
-      {
-        "scorer": "Rashford",
-        "minute": "85'",
-        "assist": "Bukayo Saka"
+        "scorer": "Michal Sadilek",
+        "minute": "6'",
+        "assist": "Alexandr Sojka"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Baturina",
-        "minute": "36'",
-        "assist": "Petar Sučić"
-      },
-      {
-        "scorer": "Musa",
-        "minute": "45+5'",
-        "assist": "Ivan Perišić"
+        "scorer": "Teboho Mokoena",
+        "minute": "83'"
       }
     ]
   },
   {
-    "group": "Group L",
-    "date": "June 17, 2026",
-    "home_team": "Ghana",
-    "away_team": "Panama",
-    "score": "1–0",
+    "match_id": 27,
+    "home_team": "Canada",
+    "away_team": "Qatar",
+    "home_score": 6,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Yirenkyi",
-        "minute": "90+5'",
-        "assist": "Antoine Semenyo"
+        "scorer": "Cyle Christopher Larin",
+        "minute": "16'"
+      },
+      {
+        "scorer": "Jonathan Christian David",
+        "minute": "29'"
+      },
+      {
+        "scorer": "Jonathan Christian David",
+        "minute": "45'"
+      },
+      {
+        "scorer": "Nathan-Dylan Saliba",
+        "minute": "64'"
+      },
+      {
+        "scorer": "Dayne Tristan St. Clair",
+        "minute": "75'"
+      },
+      {
+        "scorer": "Jonathan Christian David",
+        "minute": "90'",
+        "assist": "Nathan-Dylan Saliba"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group C",
-    "date": "June 19, 2026",
-    "home_team": "Brazil",
-    "away_team": "Haiti",
-    "score": "3–0",
+    "match_id": 28,
+    "home_team": "Switzerland",
+    "away_team": "Bosnia and Herzegovina",
+    "home_score": 4,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Matheus Cunha",
+        "scorer": "Johan Kula Manzambi",
+        "minute": "74'",
+        "assist": "Granit Xhaka"
+      },
+      {
+        "scorer": "Ruben Estephan Vargas",
+        "minute": "84'",
+        "assist": "Breel Donald Embolo"
+      },
+      {
+        "scorer": "Johan Kula Manzambi",
+        "minute": "90'",
+        "assist": "Ruben Estephan Vargas"
+      },
+      {
+        "scorer": "Granit Xhaka",
+        "minute": "90'",
+        "assist": "Ruben Estephan Vargas"
+      }
+    ],
+    "away_goals": [
+      {
+        "scorer": "Ermin Mahmic",
+        "minute": "90'"
+      }
+    ]
+  },
+  {
+    "match_id": 29,
+    "home_team": "Brazil",
+    "away_team": "Haiti",
+    "home_score": 3,
+    "away_score": 0,
+    "home_goals": [
+      {
+        "scorer": "Matheus Matheus Cunha",
         "minute": "23'"
       },
       {
-        "scorer": "Matheus Cunha",
+        "scorer": "Matheus Matheus Cunha",
         "minute": "36'",
-        "assist": "Vinícius Júnior"
+        "assist": "José Vinicius"
       },
       {
-        "scorer": "Vinícius Júnior",
-        "minute": "45+3'",
-        "assist": "Lucas Paquetá"
+        "scorer": "José Vinicius",
+        "minute": "45'",
+        "assist": "Lucas Lucas Paqueta"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group C",
-    "date": "June 19, 2026",
+    "match_id": 30,
     "home_team": "Scotland",
     "away_team": "Morocco",
-    "score": "0–1",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
@@ -754,305 +755,286 @@
     ]
   },
   {
-    "group": "Group D",
-    "date": "June 19, 2026",
-    "home_team": "United States",
+    "match_id": 31,
+    "home_team": "USA",
     "away_team": "Australia",
-    "score": "2–0",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Cameron Burgess",
-        "minute": "11' (o.g.)"
+        "scorer": "Matthew Charles Turner",
+        "minute": "11'"
       },
       {
-        "scorer": "Alexander Freeman",
+        "scorer": "Alexander Michael Freeman",
         "minute": "43'",
-        "assist": "Sergiño Dest"
+        "assist": "Sergiño Gianni Dest"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group D",
-    "date": "June 19, 2026",
+    "match_id": 32,
     "home_team": "Türkiye",
     "away_team": "Paraguay",
-    "score": "0–1",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "Matías Galarza",
+        "scorer": "Matias Galarza",
         "minute": "2'",
-        "assist": "Julio Enciso"
+        "assist": "Julio Cesar Enciso"
       }
     ]
   },
   {
-    "group": "Group E",
-    "date": "June 20, 2026",
+    "match_id": 33,
     "home_team": "Germany",
-    "away_team": "Ivory Coast",
-    "score": "2–1",
+    "away_team": "Côte d'Ivoire",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Undav",
+        "scorer": "Deniz Undav",
         "minute": "68'",
         "assist": "Nadiem Amiri"
       },
       {
-        "scorer": "Undav",
-        "minute": "90+4'",
-        "assist": "Felix Nmecha"
+        "scorer": "Deniz Undav",
+        "minute": "90'",
+        "assist": "Felix Kalu Nmecha"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Kessié",
+        "scorer": "Franck Yannick Kessie",
         "minute": "30'",
         "assist": "Yan Diomande"
       }
     ]
   },
   {
-    "group": "Group E",
-    "date": "June 20, 2026",
+    "match_id": 34,
     "home_team": "Ecuador",
     "away_team": "Curaçao",
-    "score": "0–0",
+    "home_score": 0,
+    "away_score": 0,
     "home_goals": [],
     "away_goals": []
   },
   {
-    "group": "Group F",
-    "date": "June 20, 2026",
+    "match_id": 35,
     "home_team": "Netherlands",
     "away_team": "Sweden",
-    "score": "5–1",
+    "home_score": 5,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Brobbey",
+        "scorer": "Brian Ebenezer Adjei Brobbey",
         "minute": "5'",
-        "assist": "Cody Gakpo"
+        "assist": "Cody Mathès Gakpo"
       },
       {
-        "scorer": "Brobbey",
+        "scorer": "Brian Ebenezer Adjei Brobbey",
         "minute": "17'",
-        "assist": "Denzel Dumfries"
+        "assist": "Denzel Justus Morris Dumfries"
       },
       {
-        "scorer": "Gakpo",
+        "scorer": "Cody Mathès Gakpo",
         "minute": "47'",
-        "assist": "Denzel Dumfries"
+        "assist": "Denzel Justus Morris Dumfries"
       },
       {
-        "scorer": "Gakpo",
+        "scorer": "Cody Mathès Gakpo",
         "minute": "54'",
-        "assist": "Crysencio Summerville"
+        "assist": "Crysencio Jilbert Sylverio Cir Summerville"
       },
       {
-        "scorer": "Summerville",
+        "scorer": "Crysencio Jilbert Sylverio Cir Summerville",
         "minute": "89'",
         "assist": "Memphis Depay"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Elanga",
+        "scorer": "Anthony David Junior Elanga",
         "minute": "59'",
         "assist": "Alexander Isak"
       }
     ]
   },
   {
-    "group": "Group F",
-    "date": "June 20, 2026",
+    "match_id": 36,
     "home_team": "Tunisia",
     "away_team": "Japan",
-    "score": "0–4",
+    "home_score": 0,
+    "away_score": 4,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "Kamada",
+        "scorer": "Daichi Kamada",
         "minute": "4'",
         "assist": "Keito Nakamura"
       },
       {
-        "scorer": "Ueda",
+        "scorer": "Ayase Ueda",
         "minute": "31'",
         "assist": "Keito Nakamura"
       },
       {
-        "scorer": "Ito",
+        "scorer": "Junya Ito",
         "minute": "69'",
         "assist": "Ayase Ueda"
       },
       {
-        "scorer": "Ueda",
+        "scorer": "Ayase Ueda",
         "minute": "83'",
         "assist": "Kaishu Sano"
       }
     ]
   },
   {
-    "group": "Group G",
-    "date": "June 21, 2026",
+    "match_id": 37,
     "home_team": "Belgium",
-    "away_team": "Iran",
-    "score": "0–0",
+    "away_team": "IR Iran",
+    "home_score": 0,
+    "away_score": 0,
     "home_goals": [],
     "away_goals": []
   },
   {
-    "group": "Group G",
-    "date": "June 21, 2026",
+    "match_id": 38,
     "home_team": "New Zealand",
     "away_team": "Egypt",
-    "score": "1–3",
+    "home_score": 1,
+    "away_score": 3,
     "home_goals": [
       {
-        "scorer": "Surman",
+        "scorer": "Finn Surman",
         "minute": "15'",
-        "assist": "Tim Payne"
+        "assist": "Timothy John Payne"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Mostafa Zico",
+        "scorer": "Mohamed Zaky Mostafa Zico",
         "minute": "58'",
-        "assist": "Mohamed Hany"
+        "assist": "Hany Gamal Mohamed Hany"
       },
       {
-        "scorer": "Salah",
+        "scorer": "Hamed Mahrous Mohamed Salah",
         "minute": "67'",
-        "assist": "Mostafa Zico"
+        "assist": "Mohamed Zaky Mostafa Zico"
       },
       {
-        "scorer": "Trezeguet",
+        "scorer": "Ahmed Ibrahim Trezeguet",
         "minute": "82'",
-        "assist": "Mohamed Salah"
+        "assist": "Hamed Mahrous Mohamed Salah"
       }
     ]
   },
   {
-    "group": "Group H",
-    "date": "June 21, 2026",
+    "match_id": 39,
     "home_team": "Spain",
     "away_team": "Saudi Arabia",
-    "score": "4–0",
+    "home_score": 4,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Yamal",
+        "scorer": "Lamine Yamal Yamal",
         "minute": "10'",
         "assist": "Mikel Oyarzabal"
       },
       {
-        "scorer": "Oyarzabal",
+        "scorer": "Mikel Oyarzabal",
         "minute": "21'",
         "assist": "Aymeric Laporte"
       },
       {
-        "scorer": "Oyarzabal",
+        "scorer": "Mikel Oyarzabal",
         "minute": "24'",
-        "assist": "Dani Olmo"
+        "assist": "Daniel Olmo"
       },
       {
-        "scorer": "Altambakti",
-        "minute": "49' (o.g.)"
+        "scorer": "David Raya",
+        "minute": "49'"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group H",
-    "date": "June 21, 2026",
+    "match_id": 40,
     "home_team": "Uruguay",
-    "away_team": "Cape Verde",
-    "score": "2–2",
+    "away_team": "Cabo Verde",
+    "home_score": 2,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "M. Araújo",
+        "scorer": "Maximiliano Javier Araujo",
         "minute": "44'",
-        "assist": "Federico Valverde"
+        "assist": "Federico Santiago Valverde"
       },
       {
-        "scorer": "Canobbio",
-        "minute": "45+6'",
-        "assist": "Maximiliano Araújo"
+        "scorer": "Agustin Canobbio",
+        "minute": "45'",
+        "assist": "Maximiliano Javier Araujo"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Kevin Pina",
+        "scorer": "Lenini Kevin Pina",
         "minute": "21'"
       },
       {
-        "scorer": "Helio Varela",
+        "scorer": "Sandro Helio Varela",
         "minute": "61'"
       }
     ]
   },
   {
-    "group": "Group J",
-    "date": "June 22, 2026",
-    "home_team": "Argentina",
-    "away_team": "Austria",
-    "score": "2–0",
-    "home_goals": [
-      {
-        "scorer": "Messi",
-        "minute": "38'",
-        "assist": "Facundo Medina"
-      },
-      {
-        "scorer": "Messi",
-        "minute": "90+5'"
-      }
-    ],
-    "away_goals": []
-  },
-  {
-    "group": "Group I",
-    "date": "June 22, 2026",
+    "match_id": 41,
     "home_team": "France",
     "away_team": "Iraq",
-    "score": "3–0",
+    "home_score": 3,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Mbappe",
+        "scorer": "Kylian Mbappe",
         "minute": "14'",
-        "assist": "Olise"
+        "assist": "Michael Akpovie Olise"
       },
       {
-        "scorer": "Mbappe",
+        "scorer": "Kylian Mbappe",
         "minute": "54'",
-        "assist": "Dembele"
+        "assist": "Masour Ousmane Dembele"
       },
       {
-        "scorer": "Dembele",
+        "scorer": "Masour Ousmane Dembele",
         "minute": "66'",
-        "assist": "Olise"
+        "assist": "Michael Akpovie Olise"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group I",
-    "date": "June 22, 2026",
+    "match_id": 42,
     "home_team": "Norway",
     "away_team": "Senegal",
-    "score": "3–2",
+    "home_score": 3,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Pedersen",
+        "scorer": "Marcus Holmgren Holmgren Pedersen",
         "minute": "43'"
       },
       {
-        "scorer": "Haaland",
+        "scorer": "Erling Braut Haaland",
         "minute": "48'",
-        "assist": "Odegaard"
+        "assist": "Martín Odegaard"
       },
       {
-        "scorer": "Haaland",
+        "scorer": "Erling Braut Haaland",
         "minute": "58'",
         "assist": "Patrick Berg"
       }
@@ -1061,143 +1043,162 @@
       {
         "scorer": "Ismaila Sarr",
         "minute": "53'",
-        "assist": "Sadio Mané"
+        "assist": "Sadio Mane"
       },
       {
         "scorer": "Ismaila Sarr",
-        "minute": "90+3'",
-        "assist": "Jackson"
+        "minute": "90'",
+        "assist": "Nicolas Jackson"
       }
     ]
   },
   {
-    "group": "Group J",
-    "date": "June 22, 2026",
-    "home_team": "Jordan",
-    "away_team": "Algeria",
-    "score": "1–2",
+    "match_id": 43,
+    "home_team": "Argentina",
+    "away_team": "Austria",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Alrashdan",
+        "scorer": "Lionel Andrés Messi",
+        "minute": "38'",
+        "assist": "Facundo Axel Medina"
+      },
+      {
+        "scorer": "Lionel Andrés Messi",
+        "minute": "90'"
+      }
+    ],
+    "away_goals": []
+  },
+  {
+    "match_id": 44,
+    "home_team": "Jordan",
+    "away_team": "Algeria",
+    "home_score": 1,
+    "away_score": 2,
+    "home_goals": [
+      {
+        "scorer": "Mahmoud Ahmed Nizar Alrashdan",
         "minute": "36'",
-        "assist": "Altamari"
+        "assist": "Mohammad Mousa Mousa Altamari"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Benbouali",
+        "scorer": "Ahmed Nadhir Benbouali",
         "minute": "69'",
-        "assist": "Mahrez"
+        "assist": "Riyad Karim Mahrez"
       },
       {
-        "scorer": "Gouiri",
+        "scorer": "Amine Ferid Gouiri",
         "minute": "82'"
       }
     ]
   },
   {
-    "group": "Group K",
-    "date": "June 23, 2026",
+    "match_id": 45,
     "home_team": "Portugal",
     "away_team": "Uzbekistan",
-    "score": "5–0",
+    "home_score": 5,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Ronaldo",
+        "scorer": "Ronaldo Cristiano Ronaldo",
         "minute": "6'",
-        "assist": "Joao Cancelo"
+        "assist": "Pedro Joao Cancelo"
       },
       {
-        "scorer": "Nuno Mendes",
+        "scorer": "Alexandre Nuno",
         "minute": "17'"
       },
       {
-        "scorer": "Ronaldo",
+        "scorer": "Ronaldo Cristiano Ronaldo",
         "minute": "39'",
-        "assist": "Bruno"
+        "assist": "Miguel Bruno"
       },
       {
-        "scorer": "Khusanov",
-        "minute": "60' (o.g.)"
+        "scorer": "Diogo Diogo Costa",
+        "minute": "60'"
       },
       {
-        "scorer": "Leao",
+        "scorer": "Alexandre Rafael Leao",
         "minute": "87'",
-        "assist": "Vitinha"
+        "assist": "Vitor Vitinha"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group K",
-    "date": "June 23, 2026",
+    "match_id": 46,
     "home_team": "Colombia",
     "away_team": "Congo DR",
-    "score": "1–0",
+    "home_score": 1,
+    "away_score": 0,
     "home_goals": [
       {
         "scorer": "Daniel Munoz",
         "minute": "76'",
-        "assist": "Quintero"
+        "assist": "Juan Fernando Quintero"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group L",
-    "date": "June 23, 2026",
+    "match_id": 47,
     "home_team": "England",
     "away_team": "Ghana",
-    "score": "0–0",
+    "home_score": 0,
+    "away_score": 0,
     "home_goals": [],
     "away_goals": []
   },
   {
-    "group": "Group L",
-    "date": "June 23, 2026",
+    "match_id": 48,
     "home_team": "Panama",
     "away_team": "Croatia",
-    "score": "0–1",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "budimir",
+        "scorer": "Ante Budimir",
         "minute": "54'",
-        "assist": "stanisic"
+        "assist": "Josip Stanisic"
       }
     ]
   },
   {
-    "group": "Group A",
-    "date": "June 24, 2026",
+    "match_id": 49,
     "home_team": "Czechia",
     "away_team": "Mexico",
-    "score": "0–3",
+    "home_score": 0,
+    "away_score": 3,
     "home_goals": [],
     "away_goals": [
       {
         "scorer": "Mateo Chavez",
         "minute": "55'",
-        "assist": "Luis Romo"
+        "assist": "Luis Francisco Romo"
       },
       {
-        "scorer": "Julian Quiñones",
+        "scorer": "Julián Andrés Quinones",
         "minute": "61'",
-        "assist": "Jorge Sanchez"
+        "assist": "Jorge Eduardo Sanchez"
       },
       {
-        "scorer": "Alvaro Fidalgo",
-        "minute": "90+4'",
-        "assist": "Roberto Alvarado"
+        "scorer": "Álvaro Fidalgo",
+        "minute": "90'",
+        "assist": "Roberto Carlos Alvarado"
       }
     ]
   },
   {
-    "group": "Group A",
-    "date": "June 24, 2026",
+    "match_id": 50,
     "home_team": "South Africa",
     "away_team": "South Korea",
-    "score": "1–0",
+    "home_score": 1,
+    "away_score": 0,
     "home_goals": [
       {
         "scorer": "Thapelo Maseko",
@@ -1208,37 +1209,37 @@
     "away_goals": []
   },
   {
-    "group": "Group B",
-    "date": "June 24, 2026",
+    "match_id": 51,
     "home_team": "Switzerland",
     "away_team": "Canada",
-    "score": "2–1",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Ruben Vargas",
+        "scorer": "Ruben Estephan Vargas",
         "minute": "46'",
-        "assist": "Johan Manzambi"
+        "assist": "Johan Kula Manzambi"
       },
       {
-        "scorer": "Johan Manzambi",
+        "scorer": "Johan Kula Manzambi",
         "minute": "57'",
-        "assist": "Breel Embolo"
+        "assist": "Breel Donald Embolo"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Promise David",
+        "scorer": "Promise Oluwatobi Emmanuel David",
         "minute": "76'",
-        "assist": "Saliba"
+        "assist": "Nathan-Dylan Saliba"
       }
     ]
   },
   {
-    "group": "Group B",
-    "date": "June 24, 2026",
+    "match_id": 52,
     "home_team": "Bosnia and Herzegovina",
     "away_team": "Qatar",
-    "score": "3–1",
+    "home_score": 3,
+    "away_score": 1,
     "home_goals": [
       {
         "scorer": "Kerim Alajbegovic",
@@ -1246,8 +1247,8 @@
         "assist": "Ivan Basic"
       },
       {
-        "scorer": "Mahmoud Abunada",
-        "minute": "34' (o.g.)"
+        "scorer": "Nikola Vasilj",
+        "minute": "34'"
       },
       {
         "scorer": "Ermin Mahmic",
@@ -1257,43 +1258,43 @@
     ],
     "away_goals": [
       {
-        "scorer": "Hassan Al-Haydos",
+        "scorer": "Khalid Hassan Alhaydos",
         "minute": "42'",
         "assist": "Junior Edmilson"
       }
     ]
   },
   {
-    "group": "Group C",
-    "date": "June 25, 2026",
+    "match_id": 53,
     "home_team": "Scotland",
     "away_team": "Brazil",
-    "score": "0-3",
+    "home_score": 0,
+    "away_score": 3,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "Vinícius Júnior",
+        "scorer": "José Vinicius",
         "minute": "7'",
-        "assist": "Rayan"
+        "assist": "Vitor Rayan"
       },
       {
-        "scorer": "Vinícius Júnior",
-        "minute": "45+2'",
-        "assist": "Bruno Guimarães"
+        "scorer": "José Vinicius",
+        "minute": "45'",
+        "assist": "GUIMARAESBruno Bruno"
       },
       {
-        "scorer": "Matheus Cunha",
+        "scorer": "Matheus Matheus Cunha",
         "minute": "60'",
-        "assist": "Bruno Guimarães"
+        "assist": "GUIMARAESBruno Bruno"
       }
     ]
   },
   {
-    "group": "Group C",
-    "date": "June 25, 2026",
+    "match_id": 54,
     "home_team": "Morocco",
     "away_team": "Haiti",
-    "score": "4-2",
+    "home_score": 4,
+    "away_score": 2,
     "home_goals": [
       {
         "scorer": "Achraf Hakimi",
@@ -1301,21 +1302,21 @@
       },
       {
         "scorer": "Ismael Saibari",
-        "minute": "45+1'"
+        "minute": "45'"
       },
       {
         "scorer": "Soufiane Rahimi",
         "minute": "78'"
       },
       {
-        "scorer": "Gessime Yassine",
+        "scorer": "Gessime Ben Youssef Mustapha Yassine",
         "minute": "89'"
       }
     ],
     "away_goals": [
       {
         "scorer": "Yassine Bounou",
-        "minute": "10' (o.g.)"
+        "minute": "10'"
       },
       {
         "scorer": "Wilson Isidor",
@@ -1324,98 +1325,98 @@
     ]
   },
   {
-    "group": "Group D",
-    "date": "June 25, 2026",
-    "home_team": "Turkey",
-    "away_team": "United States",
-    "score": "3-2",
+    "match_id": 55,
+    "home_team": "Türkiye",
+    "away_team": "USA",
+    "home_score": 3,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Arda Güler",
+        "scorer": "Arda Guler",
         "minute": "10'",
-        "assist": "Barış Alper Yılmaz"
+        "assist": "Can Yılmaz Uzun"
       },
       {
-        "scorer": "Orkun Kökçü",
+        "scorer": "Orkun Kokcu",
         "minute": "31'",
-        "assist": "Eren Elmalı"
+        "assist": "Evren Eren Elmali"
       },
       {
         "scorer": "Kaan Ayhan",
-        "minute": "90+8'"
+        "minute": "90'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Auston Trusty",
+        "scorer": "Auston Levi-Jesaiah Trusty",
         "minute": "3'",
-        "assist": "Sebastian Berhalter"
+        "assist": "Sebastian Matthew Berhalter"
       },
       {
-        "scorer": "Sebastian Berhalter",
+        "scorer": "Sebastian Matthew Berhalter",
         "minute": "49'"
       }
     ]
   },
   {
-    "group": "Group D",
-    "date": "June 25, 2026",
+    "match_id": 56,
     "home_team": "Paraguay",
     "away_team": "Australia",
-    "score": "0-0",
+    "home_score": 0,
+    "away_score": 0,
     "home_goals": [],
     "away_goals": []
   },
   {
-    "group": "Group E",
-    "date": "June 26, 2026",
+    "match_id": 57,
     "home_team": "Ecuador",
     "away_team": "Germany",
-    "score": "2-1",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Nilson Angulo",
+        "scorer": "Nilson David Angulo",
         "minute": "9'",
-        "assist": "Pedro Vite"
+        "assist": "Pedro Jeampierre Vite"
       },
       {
-        "scorer": "Gonzalo Plata",
+        "scorer": "Gonzalo Jordy Plata",
         "minute": "77'",
-        "assist": "Moisés Caicedo"
+        "assist": "Moisés Isaac Caicedo"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Leroy Sané",
+        "scorer": "Leroy Aziz Sane",
         "minute": "2'",
-        "assist": "Florian Wirtz"
+        "assist": "Florian Richard Wirtz"
       }
     ]
   },
   {
-    "group": "Group E",
-    "date": "June 26, 2026",
+    "match_id": 58,
     "home_team": "Curaçao",
-    "away_team": "Ivory Coast",
-    "score": "0-2",
+    "away_team": "Côte d'Ivoire",
+    "home_score": 0,
+    "away_score": 2,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "Nicolas Pépé",
+        "scorer": "Nicolas Pepe",
         "minute": "7'"
       },
       {
-        "scorer": "Nicolas Pépé",
+        "scorer": "Nicolas Pepe",
         "minute": "64'"
       }
     ]
   },
   {
-    "group": "Group F",
-    "date": "June 26, 2026",
+    "match_id": 59,
     "home_team": "Tunisia",
     "away_team": "Netherlands",
-    "score": "1-3",
+    "home_score": 1,
+    "away_score": 3,
     "home_goals": [
       {
         "scorer": "Hazem Mastouri",
@@ -1424,25 +1425,25 @@
     ],
     "away_goals": [
       {
-        "scorer": "Ellyes Skhiri",
-        "minute": "3' (o.g.)"
+        "scorer": "Bart Verbruggen",
+        "minute": "3'"
       },
       {
-        "scorer": "Brian Brobbey",
+        "scorer": "Brian Ebenezer Adjei Brobbey",
         "minute": "7'"
       },
       {
-        "scorer": "Jan Paul van Hecke",
+        "scorer": "Paul Jan-Paul Van Hecke",
         "minute": "62'"
       }
     ]
   },
   {
-    "group": "Group F",
-    "date": "June 26, 2026",
+    "match_id": 60,
     "home_team": "Japan",
     "away_team": "Sweden",
-    "score": "1-1",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
         "scorer": "Daizen Maeda",
@@ -1451,20 +1452,20 @@
     ],
     "away_goals": [
       {
-        "scorer": "Anthony Elanga",
+        "scorer": "Anthony David Junior Elanga",
         "minute": "62'"
       }
     ]
   },
   {
-    "group": "Group G",
-    "date": "June 27, 2026",
+    "match_id": 61,
     "home_team": "New Zealand",
     "away_team": "Belgium",
-    "score": "1-5",
+    "home_score": 1,
+    "away_score": 5,
     "home_goals": [
       {
-        "scorer": "Elijah Just",
+        "scorer": "Elijah Henry Just",
         "minute": "84'"
       }
     ],
@@ -1486,20 +1487,20 @@
         "minute": "86'"
       },
       {
-        "scorer": "Alexis Saelemaekers",
-        "minute": "90+4'"
+        "scorer": "Alexis Jesse Saelemaekers",
+        "minute": "90'"
       }
     ]
   },
   {
-    "group": "Group G",
-    "date": "June 27, 2026",
+    "match_id": 62,
     "home_team": "Egypt",
-    "away_team": "Iran",
-    "score": "1-1",
+    "away_team": "IR Iran",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Mahmoud Saber",
+        "scorer": "Saber Abdelmohsen Mahmoud",
         "minute": "5'"
       }
     ],
@@ -1511,111 +1512,111 @@
     ]
   },
   {
-    "group": "Group H",
-    "date": "June 27, 2026",
+    "match_id": 63,
     "home_team": "Uruguay",
     "away_team": "Spain",
-    "score": "0-1",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "Álex Baena",
+        "scorer": "Alejandro Baena",
         "minute": "42'",
         "assist": "Marcos Llorente"
       }
     ]
   },
   {
-    "group": "Group H",
-    "date": "June 27, 2026",
+    "match_id": 64,
     "home_team": "Cabo Verde",
     "away_team": "Saudi Arabia",
-    "score": "0-0",
+    "home_score": 0,
+    "away_score": 0,
     "home_goals": [],
     "away_goals": []
   },
   {
-    "group": "Group I",
-    "date": "June 26, 2026",
+    "match_id": 65,
     "home_team": "Norway",
     "away_team": "France",
-    "score": "1–4",
+    "home_score": 1,
+    "away_score": 4,
     "home_goals": [
       {
-        "scorer": "Thelo Aasgaard",
+        "scorer": "Thelonious Gerard Aasgaard",
         "minute": "21'",
-        "assist": "Andreas Schjelderup"
+        "assist": "Andreas Rædergård Schjelderup"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Ousmane Dembélé",
+        "scorer": "Masour Ousmane Dembele",
         "minute": "7'",
-        "assist": "Kylian Mbappé"
+        "assist": "Kylian Mbappe"
       },
       {
-        "scorer": "Ousmane Dembélé",
+        "scorer": "Masour Ousmane Dembele",
         "minute": "20'",
-        "assist": "Kylian Mbappé"
+        "assist": "Kylian Mbappe"
       },
       {
-        "scorer": "Ousmane Dembélé",
+        "scorer": "Masour Ousmane Dembele",
         "minute": "32'",
-        "assist": "Aurélien Tchouaméni"
+        "assist": "Aurélien Djani Tchouameni"
       },
       {
-        "scorer": "Désiré Doué",
-        "minute": "90+4'",
-        "assist": "Bradley Barcola"
+        "scorer": "Désiré Nonka-Maho Doue",
+        "minute": "90'",
+        "assist": "Bradley Jean-Manuel Essolisa Barcola"
       }
     ]
   },
   {
-    "group": "Group I",
-    "date": "June 26, 2026",
+    "match_id": 66,
     "home_team": "Senegal",
     "away_team": "Iraq",
-    "score": "5–0",
+    "home_score": 5,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Habib Diarra",
+        "scorer": "Habib Mbacke Diarra",
         "minute": "4'",
         "assist": "Abdoulaye Seck"
       },
       {
-        "scorer": "Ismaïla Sarr",
+        "scorer": "Ismaila Sarr",
         "minute": "56'",
         "assist": "Lamine Camara"
       },
       {
-        "scorer": "Pape Gueye",
+        "scorer": "Pape Alassane Gueye",
         "minute": "59'",
-        "assist": "Ismaïla Sarr"
+        "assist": "Ismaila Sarr"
       },
       {
-        "scorer": "Pape Gueye",
+        "scorer": "Pape Alassane Gueye",
         "minute": "71'",
-        "assist": "Iliman Ndiaye"
+        "assist": "Iliman Cheikh Baroy Ndiaye"
       },
       {
-        "scorer": "Iliman Ndiaye",
+        "scorer": "Iliman Cheikh Baroy Ndiaye",
         "minute": "82'",
-        "assist": "Pape Gueye"
+        "assist": "Pape Alassane Gueye"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Group J",
-    "date": "June 27, 2026",
+    "match_id": 67,
     "home_team": "Jordan",
     "away_team": "Argentina",
-    "score": "1–3",
+    "home_score": 1,
+    "away_score": 3,
     "home_goals": [
       {
-        "scorer": "Musa Al-Taamari",
+        "scorer": "Mohammad Mousa Mousa Altamari",
         "minute": "55'",
-        "assist": "Ihsan Haddad"
+        "assist": "Manel Farhan Ehsan Haddad"
       }
     ],
     "away_goals": [
@@ -1624,41 +1625,41 @@
         "minute": "19'"
       },
       {
-        "scorer": "Lautaro Martínez",
-        "minute": "31' (pen.)"
+        "scorer": "Lautaro Javier Martinez",
+        "minute": "31'"
       },
       {
-        "scorer": "Lionel Messi",
+        "scorer": "Lionel Andrés Messi",
         "minute": "80'"
       }
     ]
   },
   {
-    "group": "Group J",
-    "date": "June 27, 2026",
+    "match_id": 68,
     "home_team": "Algeria",
     "away_team": "Austria",
-    "score": "3–3",
+    "home_score": 3,
+    "away_score": 3,
     "home_goals": [
       {
         "scorer": "Rafik Belghali",
         "minute": "45'",
-        "assist": "Riyad Mahrez"
+        "assist": "Riyad Karim Mahrez"
       },
       {
-        "scorer": "Riyad Mahrez",
+        "scorer": "Riyad Karim Mahrez",
         "minute": "60'",
-        "assist": "Houssem Aouar"
+        "assist": "Houssem-Eddine Chaabane Aouar"
       },
       {
-        "scorer": "Riyad Mahrez",
-        "minute": "90+3'",
-        "assist": "Houssem Aouar"
+        "scorer": "Riyad Karim Mahrez",
+        "minute": "90'",
+        "assist": "Houssem-Eddine Chaabane Aouar"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Marko Arnautović",
+        "scorer": "Marko Arnautovic",
         "minute": "28'",
         "assist": "David Alaba"
       },
@@ -1668,40 +1669,40 @@
         "assist": "Nicolas Seiwald"
       },
       {
-        "scorer": "Saša Kalajdžić",
-        "minute": "90+6'",
+        "scorer": "Saša Kalajdzic",
+        "minute": "90'",
         "assist": "Michael Gregoritsch"
       }
     ]
   },
   {
-    "group": "Group K",
-    "date": "June 28, 2026",
+    "match_id": 69,
     "home_team": "Colombia",
     "away_team": "Portugal",
-    "score": "0–0",
+    "home_score": 0,
+    "away_score": 0,
     "home_goals": [],
     "away_goals": []
   },
   {
-    "group": "Group K",
-    "date": "June 28, 2026",
-    "home_team": "DR Congo",
+    "match_id": 70,
+    "home_team": "Congo DR",
     "away_team": "Uzbekistan",
-    "score": "3–1",
+    "home_score": 3,
+    "away_score": 1,
     "home_goals": [
       {
         "scorer": "Yoane Wissa",
-        "minute": "68' (pen.)"
+        "minute": "68'"
       },
       {
-        "scorer": "Fiston Mayele",
+        "scorer": "Mayele Fiston Mayele",
         "minute": "78'"
       },
       {
         "scorer": "Yoane Wissa",
-        "minute": "90+1'",
-        "assist": "Meschack Elia"
+        "minute": "90'",
+        "assist": "Meschack Lina Elia"
       }
     ],
     "away_goals": [
@@ -1713,31 +1714,31 @@
     ]
   },
   {
-    "group": "Group L",
-    "date": "June 28, 2026",
+    "match_id": 71,
     "home_team": "Panama",
     "away_team": "England",
-    "score": "0–2",
+    "home_score": 0,
+    "away_score": 2,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "Jude Bellingham",
+        "scorer": "Jude Victor William Bellingham",
         "minute": "62'",
-        "assist": "Bukayo Saka"
+        "assist": "Bukayo Ayoyinka Saka"
       },
       {
-        "scorer": "Harry Kane",
+        "scorer": "Harry Edward Kane",
         "minute": "67'",
-        "assist": "Jude Bellingham"
+        "assist": "Jude Victor William Bellingham"
       }
     ]
   },
   {
-    "group": "Group L",
-    "date": "June 28, 2026",
+    "match_id": 72,
     "home_team": "Croatia",
     "away_team": "Ghana",
-    "score": "2–1",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
         "scorer": "Petar Sucic",
@@ -1753,40 +1754,40 @@
       {
         "scorer": "Derrick Luckassen",
         "minute": "73'",
-        "assist": "Ernest Nuamah"
+        "assist": "Ernest Nuamah Nuamah"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "June 29, 2026",
+    "match_id": 73,
     "home_team": "South Africa",
     "away_team": "Canada",
-    "score": "0–1",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
         "scorer": "Stephen Eustaquio",
-        "minute": "90+2'"
+        "minute": "90'"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "June 29, 2026",
+    "match_id": 74,
     "home_team": "Brazil",
     "away_team": "Japan",
-    "score": "2–1",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Casemiro",
+        "scorer": "Henrique",
         "minute": "56'",
-        "assist": "Gabriel Magalhães"
+        "assist": "Gabriel Gabriel Magalhaes"
       },
       {
-        "scorer": "Gabriel Martinelli",
-        "minute": "90+5'",
-        "assist": "Bruno Guimarães"
+        "scorer": "MARTINELLIGabriel Gabriel",
+        "minute": "90'",
+        "assist": "GUIMARAESBruno Bruno"
       }
     ],
     "away_goals": [
@@ -1797,53 +1798,53 @@
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "June 30, 2026",
+    "match_id": 75,
     "home_team": "Germany",
     "away_team": "Paraguay",
-    "score": "1–1",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Kai Havertz",
+        "scorer": "Kai Lukas Havertz",
         "minute": "54'",
-        "assist": "Florian Wirtz"
+        "assist": "Florian Richard Wirtz"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Julio Enciso",
+        "scorer": "Julio Cesar Enciso",
         "minute": "42'",
-        "assist": "Matías Galarza"
+        "assist": "Matias Galarza"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "June 30, 2026",
+    "match_id": 76,
     "home_team": "Netherlands",
     "away_team": "Morocco",
-    "score": "1–1",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Cody Gakpo",
+        "scorer": "Cody Mathès Gakpo",
         "minute": "72'",
-        "assist": "Crysencio Summerville"
+        "assist": "Crysencio Jilbert Sylverio Cir Summerville"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Issa Diop",
-        "minute": "90+1'",
+        "scorer": "Issa Laye Lucas Jean Diop",
+        "minute": "90'",
         "assist": "Chemsdine Talbi"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "June 30, 2026",
-    "home_team": "Ivory Coast",
+    "match_id": 77,
+    "home_team": "Côte d'Ivoire",
     "away_team": "Norway",
-    "score": "1–2",
+    "home_score": 1,
+    "away_score": 2,
     "home_goals": [
       {
         "scorer": "Amad Diallo",
@@ -1852,144 +1853,144 @@
     ],
     "away_goals": [
       {
-        "scorer": "Antonio Nusa",
+        "scorer": "Antonio Eromonsele Nordby Nusa",
         "minute": "39'"
       },
       {
-        "scorer": "Erling Haaland",
+        "scorer": "Erling Braut Haaland",
         "minute": "86'",
         "assist": "Patrick Berg"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "June 30, 2026",
+    "match_id": 78,
     "home_team": "France",
     "away_team": "Sweden",
-    "score": "3–0",
+    "home_score": 3,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Kylian Mbappé",
+        "scorer": "Kylian Mbappe",
         "minute": "45'"
       },
       {
-        "scorer": "Bradley Barcola",
+        "scorer": "Bradley Jean-Manuel Essolisa Barcola",
         "minute": "53'",
-        "assist": "Michael Olise"
+        "assist": "Michael Akpovie Olise"
       },
       {
-        "scorer": "Kylian Mbappé",
+        "scorer": "Kylian Mbappe",
         "minute": "74'",
-        "assist": "Michael Olise"
+        "assist": "Michael Akpovie Olise"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Round of 32",
-    "date": "June 30, 2026",
+    "match_id": 79,
     "home_team": "Mexico",
     "away_team": "Ecuador",
-    "score": "2–0",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Julián Quiñones",
+        "scorer": "Julián Andrés Quinones",
         "minute": "22'",
-        "assist": "Roberto Alvarado"
+        "assist": "Roberto Carlos Alvarado"
       },
       {
-        "scorer": "Raúl Jiménez",
+        "scorer": "Raúl Alonso Jimenez",
         "minute": "31'",
-        "assist": "Julián Quiñones"
+        "assist": "Julián Andrés Quinones"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Round of 32",
-    "date": "July 1, 2026",
+    "match_id": 80,
     "home_team": "England",
-    "away_team": "DR Congo",
-    "score": "2–1",
+    "away_team": "Congo DR",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Harry Kane",
+        "scorer": "Harry Edward Kane",
         "minute": "75'",
-        "assist": "Anthony Gordon"
+        "assist": "Anthony Michael Gordon"
       },
       {
-        "scorer": "Harry Kane",
+        "scorer": "Harry Edward Kane",
         "minute": "86'",
-        "assist": "Anthony Gordon"
+        "assist": "Anthony Michael Gordon"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Brian Cipenga",
+        "scorer": "Kibambe Brian Cipenga",
         "minute": "7'"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "July 1, 2026",
+    "match_id": 81,
     "home_team": "Belgium",
     "away_team": "Senegal",
-    "score": "3–2",
+    "home_score": 3,
+    "away_score": 2,
     "home_goals": [
       {
         "scorer": "Romelu Lukaku",
         "minute": "86'",
-        "assist": "Thomas Meunier"
+        "assist": "Thomas Andre Meunier"
       },
       {
-        "scorer": "Youri Tielemans",
+        "scorer": "Youri Marion Tielemans",
         "minute": "89'",
         "assist": "Leandro Trossard"
       },
       {
-        "scorer": "Youri Tielemans",
-        "minute": "120+5' (pen.)"
+        "scorer": "Youri Marion Tielemans",
+        "minute": "120'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Habib Diarra",
+        "scorer": "Habib Mbacke Diarra",
         "minute": "25'"
       },
       {
-        "scorer": "Ismaïla Sarr",
+        "scorer": "Ismaila Sarr",
         "minute": "51'",
-        "assist": "Moussa Niakhaté"
+        "assist": "Moussa Niakhate"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "July 1, 2026",
-    "home_team": "United States",
+    "match_id": 82,
+    "home_team": "USA",
     "away_team": "Bosnia and Herzegovina",
-    "score": "2–0",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Folarin Balogun",
+        "scorer": "Folarin Jolaoluwa Balogun",
         "minute": "45'",
-        "assist": "Malik Tillman"
+        "assist": "Malik Leon Tillman"
       },
       {
-        "scorer": "Malik Tillman",
+        "scorer": "Malik Leon Tillman",
         "minute": "82'"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Round of 32",
-    "date": "July 2, 2026",
+    "match_id": 83,
     "home_team": "Spain",
     "away_team": "Austria",
-    "score": "3-0",
+    "home_score": 3,
+    "away_score": 0,
     "home_goals": [
       {
         "scorer": "Mikel Oyarzabal",
@@ -1997,9 +1998,9 @@
         "assist": "Marc Cucurella"
       },
       {
-        "scorer": "Pedro Porro",
+        "scorer": "Pedro Antonio Porro",
         "minute": "66'",
-        "assist": "Alex Baena"
+        "assist": "Alejandro Baena"
       },
       {
         "scorer": "Mikel Oyarzabal",
@@ -2010,41 +2011,41 @@
     "away_goals": []
   },
   {
-    "group": "Round of 32",
-    "date": "July 2, 2026",
+    "match_id": 84,
     "home_team": "Portugal",
     "away_team": "Croatia",
-    "score": "2-1",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Cristiano Ronaldo",
-        "minute": "68' (pen.)"
+        "scorer": "Ronaldo Cristiano Ronaldo",
+        "minute": "68'"
       },
       {
-        "scorer": "Gonçalo Ramos",
-        "minute": "90+4'",
-        "assist": "Rafael Leão"
+        "scorer": "RAMOSGonçalo Goncalo",
+        "minute": "90'",
+        "assist": "Alexandre Rafael Leao"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Ivan Perišić",
+        "scorer": "Ivan Perisic",
         "minute": "53'",
-        "assist": "Josip Stanišić"
+        "assist": "Josip Stanisic"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "July 2, 2026",
+    "match_id": 85,
     "home_team": "Switzerland",
     "away_team": "Algeria",
-    "score": "2-0",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Breel Embolo",
+        "scorer": "Breel Donald Embolo",
         "minute": "10'",
-        "assist": "Johan Manzambi"
+        "assist": "Johan Kula Manzambi"
       },
       {
         "scorer": "Dan Ndoye",
@@ -2054,204 +2055,201 @@
     "away_goals": []
   },
   {
-    "group": "Round of 32",
-    "date": "July 3, 2026",
+    "match_id": 86,
     "home_team": "Australia",
     "away_team": "Egypt",
-    "score": "1–1",
-    "result_type": "Penalties",
-    "penalty_score": "2–4",
+    "home_score": 1,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Mohamed Hany",
-        "minute": "55' (o.g.)"
+        "scorer": "Mathew David Ryan",
+        "minute": "55'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Emam Ashour",
+        "scorer": "Ashour Metwaly Emam",
         "minute": "13'"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "July 3, 2026",
+    "match_id": 87,
     "home_team": "Argentina",
-    "away_team": "Cape Verde",
-    "score": "3–2",
-    "result_type": "AET",
+    "away_team": "Cabo Verde",
+    "home_score": 3,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Lionel Messi",
+        "scorer": "Lionel Andrés Messi",
         "minute": "29'"
       },
       {
-        "scorer": "Lisandro Martínez",
+        "scorer": "Lisandro Martinez",
         "minute": "92'"
       },
       {
-        "scorer": "Diney",
-        "minute": "111' (o.g.)"
+        "scorer": "Juan Agustín Musso",
+        "minute": "111'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Deroy Duarte",
+        "scorer": "Deroy Deroy Duarte",
         "minute": "59'"
       },
       {
-        "scorer": "Sidny Lopes Cabral",
+        "scorer": "CABRALSidny Sidny Lopes",
         "minute": "103'"
       }
     ]
   },
   {
-    "group": "Round of 32",
-    "date": "July 3, 2026",
+    "match_id": 88,
     "home_team": "Colombia",
     "away_team": "Ghana",
-    "score": "1–0",
+    "home_score": 1,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Jhon Arias",
+        "scorer": "Jhon Adolfo Arias",
         "minute": "14'",
-        "assist": "Luis Suárez"
+        "assist": "Luis Javier Suarez"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Round of 16",
-    "date": "July 4, 2026",
-    "home_team": "Canada",
-    "away_team": "Morocco",
-    "score": "0–3",
+    "match_id": 89,
+    "home_team": "Paraguay",
+    "away_team": "France",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
-        "scorer": "Azzedine Ounahi",
+        "scorer": "Kylian Mbappe",
+        "minute": "70'"
+      }
+    ]
+  },
+  {
+    "match_id": 90,
+    "home_team": "Canada",
+    "away_team": "Morocco",
+    "home_score": 0,
+    "away_score": 3,
+    "home_goals": [],
+    "away_goals": [
+      {
+        "scorer": "Azz-Eddine Ounahi",
         "minute": "50'",
         "assist": "Achraf Hakimi"
       },
       {
-        "scorer": "Azzedine Ounahi",
+        "scorer": "Azz-Eddine Ounahi",
         "minute": "82'",
         "assist": "Brahim Diaz"
       },
       {
         "scorer": "Soufiane Rahimi",
-        "minute": "90+8'",
+        "minute": "90'",
         "assist": "Brahim Diaz"
       }
     ]
   },
   {
-    "group": "Round of 16",
-    "date": "July 4, 2026",
-    "home_team": "Paraguay",
-    "away_team": "France",
-    "score": "0–1",
-    "home_goals": [],
-    "away_goals": [
-      {
-        "scorer": "Mbappe",
-        "minute": "70' (pen.)"
-      }
-    ]
-  },
-  {
-    "group": "Round of 16",
-    "date": "July 5, 2026",
+    "match_id": 91,
     "home_team": "Brazil",
     "away_team": "Norway",
-    "score": "1–2",
+    "home_score": 1,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Neymar",
-        "minute": "90+10' (pen.)"
+        "scorer": "Neymar Neymar Jr",
+        "minute": "90'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Haaland",
+        "scorer": "Erling Braut Haaland",
         "minute": "79'",
-        "assist": "Schjelderup"
+        "assist": "Andreas Rædergård Schjelderup"
       },
       {
-        "scorer": "Haaland",
+        "scorer": "Erling Braut Haaland",
         "minute": "90'"
       }
     ]
   },
   {
-    "group": "Round of 16",
-    "date": "July 5, 2026",
+    "match_id": 92,
     "home_team": "Mexico",
     "away_team": "England",
-    "score": "2–3",
+    "home_score": 2,
+    "away_score": 3,
     "home_goals": [
       {
-        "scorer": "Quiñones",
+        "scorer": "Julián Andrés Quinones",
         "minute": "42'"
       },
       {
-        "scorer": "Jiménez",
-        "minute": "69' (pen.)"
+        "scorer": "Raúl Alonso Jimenez",
+        "minute": "69'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Bellingham",
+        "scorer": "Jude Victor William Bellingham",
         "minute": "36'",
-        "assist": "Saka"
+        "assist": "Bukayo Ayoyinka Saka"
       },
       {
-        "scorer": "Bellingham",
+        "scorer": "Jude Victor William Bellingham",
         "minute": "38'",
-        "assist": "Kane"
+        "assist": "Harry Edward Kane"
       },
       {
-        "scorer": "Kane",
-        "minute": "60' (pen.)"
+        "scorer": "Harry Edward Kane",
+        "minute": "60'"
       }
     ]
   },
   {
-    "group": "Round of 16",
-    "date": "July 6, 2026",
+    "match_id": 93,
     "home_team": "Portugal",
     "away_team": "Spain",
-    "score": "0–1",
+    "home_score": 0,
+    "away_score": 1,
     "home_goals": [],
     "away_goals": [
       {
         "scorer": "Mikel Merino",
-        "minute": "90+1'",
+        "minute": "90'",
         "assist": "Ferran Torres"
       }
     ]
   },
   {
-    "group": "Round of 16",
-    "date": "July 6, 2026",
+    "match_id": 94,
     "home_team": "USA",
     "away_team": "Belgium",
-    "score": "1–4",
+    "home_score": 1,
+    "away_score": 4,
     "home_goals": [
       {
-        "scorer": "Malik Tillman",
+        "scorer": "Malik Leon Tillman",
         "minute": "31'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Charles De Ketelaere",
+        "scorer": "Charles Marc De Ketelaere",
         "minute": "9'",
-        "assist": "Nicolas Raskin"
+        "assist": "Nicolas Thierry Raskin"
       },
       {
-        "scorer": "Charles De Ketelaere",
+        "scorer": "Charles Marc De Ketelaere",
         "minute": "33'",
         "assist": "Leandro Trossard"
       },
@@ -2261,25 +2259,25 @@
       },
       {
         "scorer": "Romelu Lukaku",
-        "minute": "90+3'"
+        "minute": "90'"
       }
     ]
   },
   {
-    "group": "Round of 16",
-    "date": "July 7, 2026",
+    "match_id": 95,
     "home_team": "Argentina",
     "away_team": "Egypt",
-    "score": "3–2",
+    "home_score": 3,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Cristian Romero",
+        "scorer": "Cristian Gabriel Romero",
         "minute": "26'",
-        "assist": "Lionel Messi"
+        "assist": "Lionel Andrés Messi"
       },
       {
-        "scorer": "Lionel Messi",
-        "minute": "40' (pen.)"
+        "scorer": "Lionel Andrés Messi",
+        "minute": "40'"
       },
       {
         "scorer": "Julián Alvarez",
@@ -2289,196 +2287,196 @@
     ],
     "away_goals": [
       {
-        "scorer": "Yasser Ibrahim",
+        "scorer": "Ahmed Ibrahim Yasser",
         "minute": "15'",
-        "assist": "Mohamed Salah"
+        "assist": "Hamed Mahrous Mohamed Salah"
       },
       {
-        "scorer": "Mostafa Zico",
+        "scorer": "Mohamed Zaky Mostafa Zico",
         "minute": "67'",
-        "assist": "Haissem Hassan"
+        "assist": "Yousry Fouad Haissem Hassan"
       }
     ]
   },
   {
-    "group": "Round of 16",
-    "date": "July 7, 2026",
+    "match_id": 96,
     "home_team": "Switzerland",
     "away_team": "Colombia",
-    "score": "0–0",
+    "home_score": 0,
+    "away_score": 0,
     "home_goals": [],
     "away_goals": []
   },
   {
-    "group": "Quarter-finals",
-    "date": "July 9, 2026",
+    "match_id": 97,
     "home_team": "France",
     "away_team": "Morocco",
-    "score": "2–0",
+    "home_score": 2,
+    "away_score": 0,
     "home_goals": [
       {
-        "scorer": "Kylian Mbappé",
+        "scorer": "Kylian Mbappe",
         "minute": "60'",
-        "assist": "Ousmane Dembélé"
+        "assist": "Masour Ousmane Dembele"
       },
       {
-        "scorer": "Bradley Barcola",
+        "scorer": "Bradley Jean-Manuel Essolisa Barcola",
         "minute": "66'",
-        "assist": "Kylian Mbappé"
+        "assist": "Kylian Mbappe"
       }
     ],
     "away_goals": []
   },
   {
-    "group": "Quarter-finals",
-    "date": "July 10, 2026",
+    "match_id": 98,
     "home_team": "Spain",
     "away_team": "Belgium",
-    "score": "2–1",
+    "home_score": 2,
+    "away_score": 1,
     "home_goals": [
       {
-        "scorer": "Dani Olmo",
+        "scorer": "Daniel Olmo",
         "minute": "30'"
       },
       {
-        "scorer": "Lamine Yamal",
+        "scorer": "Lamine Yamal Yamal",
         "minute": "88'"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Charles De Ketelaere",
+        "scorer": "Charles Marc De Ketelaere",
         "minute": "41'",
-        "assist": "Loïs Openda"
+        "assist": "Thibaut Nicolas Courtois"
       }
     ]
   },
   {
-    "group": "Quarter-finals",
-    "date": "July 11, 2026",
+    "match_id": 99,
     "home_team": "Norway",
     "away_team": "England",
-    "score": "1–2",
+    "home_score": 1,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Andreas Schjelderup",
+        "scorer": "Andreas Rædergård Schjelderup",
         "minute": "36'",
-        "assist": "Martin Ødegaard"
+        "assist": "Martín Odegaard"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Jude Bellingham",
-        "minute": "45+2'",
-        "assist": "Anthony Gordon"
+        "scorer": "Jude Victor William Bellingham",
+        "minute": "45'",
+        "assist": "Anthony Michael Gordon"
       },
       {
-        "scorer": "Jude Bellingham",
+        "scorer": "Jude Victor William Bellingham",
         "minute": "93'"
       }
     ]
   },
   {
-    "group": "Quarter-finals",
-    "date": "July 12, 2026",
+    "match_id": 100,
     "home_team": "Argentina",
     "away_team": "Switzerland",
-    "score": "3–1",
+    "home_score": 3,
+    "away_score": 1,
     "home_goals": [
       {
         "scorer": "Alexis Mac Allister",
         "minute": "10'",
-        "assist": "Lionel Messi"
+        "assist": "Lionel Andrés Messi"
       },
       {
         "scorer": "Julián Alvarez",
         "minute": "112'",
-        "assist": "José Manuel López"
+        "assist": "Jose Manuel Alberto Lopez"
       },
       {
-        "scorer": "Lautaro Martínez",
-        "minute": "120+1'"
+        "scorer": "Lautaro Javier Martinez",
+        "minute": "120'"
       }
     ],
     "away_goals": [
       {
         "scorer": "Dan Ndoye",
         "minute": "67'",
-        "assist": "Ricardo Rodríguez"
+        "assist": "Ricardo Ivan Rodriguez"
       }
     ]
   },
   {
-    "group": "Semi-finals",
-    "date": "July 14, 2026",
+    "match_id": 101,
     "home_team": "France",
     "away_team": "Spain",
-    "score": "0–2",
+    "home_score": 0,
+    "away_score": 2,
     "home_goals": [],
     "away_goals": [
       {
         "scorer": "Mikel Oyarzabal",
-        "minute": "22' (pen.)"
+        "minute": "22'"
       },
       {
-        "scorer": "Pedro Porro",
+        "scorer": "Pedro Antonio Porro",
         "minute": "58'",
-        "assist": "Dani Olmo"
+        "assist": "Daniel Olmo"
       }
     ]
   },
   {
-    "group": "Semi-finals",
-    "date": "July 15, 2026",
+    "match_id": 102,
     "home_team": "England",
     "away_team": "Argentina",
-    "score": "1–2",
+    "home_score": 1,
+    "away_score": 2,
     "home_goals": [
       {
-        "scorer": "Anthony Gordon",
+        "scorer": "Anthony Michael Gordon",
         "minute": "55'",
-        "assist": "Morgan Rogers"
+        "assist": "Morgan Elliot Rogers"
       }
     ],
     "away_goals": [
       {
-        "scorer": "Enzo Fernández",
+        "scorer": "Enzo Jeremías Fernandez",
         "minute": "85'",
-        "assist": "Lionel Messi"
+        "assist": "Lionel Andrés Messi"
       },
       {
-        "scorer": "Lautaro Martínez",
-        "minute": "90+2'",
-        "assist": "Lionel Messi"
+        "scorer": "Lautaro Javier Martinez",
+        "minute": "90'",
+        "assist": "Lionel Andrés Messi"
       }
     ]
   },
   {
-    "group": "Third-place match",
-    "date": "July 18, 2026",
+    "match_id": 103,
     "home_team": "France",
     "away_team": "England",
-    "score": "4–6",
+    "home_score": 4,
+    "away_score": 6,
     "home_goals": [
       {
-        "scorer": "Kylian Mbappé",
+        "scorer": "Kylian Mbappe",
         "minute": "48'",
-        "assist": "Michael Olise"
+        "assist": "Michael Akpovie Olise"
       },
       {
-        "scorer": "Bradley Barcola",
+        "scorer": "Bradley Jean-Manuel Essolisa Barcola",
         "minute": "54'",
-        "assist": "Kylian Mbappé"
+        "assist": "Kylian Mbappe"
       },
       {
-        "scorer": "Kylian Mbappé",
+        "scorer": "Kylian Mbappe",
         "minute": "66'",
-        "assist": "Michael Olise"
+        "assist": "Michael Akpovie Olise"
       },
       {
-        "scorer": "Ousmane Dembélé",
-        "minute": "90+6'",
-        "assist": "Dayot Upamecano"
+        "scorer": "Masour Ousmane Dembele",
+        "minute": "90'",
+        "assist": "Dayotchanculle Oswald Upamecano"
       }
     ],
     "away_goals": [
@@ -2487,41 +2485,41 @@
         "minute": "3'"
       },
       {
-        "scorer": "Ezri Konsa",
+        "scorer": "Ezri Ngoyo Konsa",
         "minute": "18'",
         "assist": "Declan Rice"
       },
       {
-        "scorer": "Bukayo Saka",
+        "scorer": "Bukayo Ayoyinka Saka",
         "minute": "37'",
         "assist": "Marcus Rashford"
       },
       {
-        "scorer": "Bukayo Saka",
-        "minute": "45+1'",
-        "assist": "Eberechi Eze"
+        "scorer": "Bukayo Ayoyinka Saka",
+        "minute": "45'",
+        "assist": "Eberechi Oluchi Eze"
       },
       {
-        "scorer": "Bukayo Saka",
-        "minute": "87' (pen.)"
+        "scorer": "Bukayo Ayoyinka Saka",
+        "minute": "87'"
       },
       {
-        "scorer": "Jude Bellingham",
-        "minute": "90+8'"
+        "scorer": "Jude Victor William Bellingham",
+        "minute": "90'"
       }
     ]
   },
   {
-    "group": "Final",
-    "date": "July 19, 2026",
+    "match_id": 104,
     "home_team": "Spain",
     "away_team": "Argentina",
-    "score": "1–0",
+    "home_score": 1,
+    "away_score": 0,
     "home_goals": [
       {
         "scorer": "Ferran Torres",
         "minute": "106'",
-        "assist": "Nico Williams"
+        "assist": "Nicholas Williams"
       }
     ],
     "away_goals": []

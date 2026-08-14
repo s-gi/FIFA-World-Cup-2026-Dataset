@@ -2,12 +2,13 @@
 
 ## 🔗 Dataset Links
 * **Kaggle:** [FIFA World Cup 2026 Dataset](https://www.kaggle.com/datasets/mominullptr/fifa-world-cup-2026-dataset)
+* **Zenodo DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21592427.svg)](https://doi.org/10.5281/zenodo.21592427)
 * **GitHub:** [FIFA-World-Cup-2026-Dataset](https://github.com/mominullptr/FIFA-World-Cup-2026-Dataset)
 * **Hugging Face:** [fifa-world-cup-2026-dataset](https://huggingface.co/datasets/Mominullptr/fifa-world-cup-2026-dataset)
 
 **The most complete and actively updated FIFA World Cup 2026 dataset on Kaggle.** A clean, authentic, relational dataset covering the entire tournament (June 11 – July 19, 2026) with the first-ever 48-team format. Includes real match results updated daily, 1,248 players across all 48 squads, expected goals (xG), minute-by-minute match events, and per-team match statistics sourced from FIFA.com and verified providers.
 
-> **Why this dataset?** Unlike other World Cup datasets, this one is (1) updated daily with real match results as games are played, (2) fully relational with normalized foreign keys for SQL/database modeling, (3) contains zero synthetic data — every stat is sourced and traceable, and (4) includes advanced metrics like xG, match team stats, and VAR events.
+> **Why this dataset?** Unlike other World Cup datasets, this one is (1) updated daily with real match results as games are played, (2) fully relational with normalized foreign keys for SQL/database modeling, (3) 100% authentic for all match results, events, lineups, and team stats (with player market valuations combining verified Transfermarkt values for star players with rank-calibrated heuristic estimates for remaining roster members), and (4) includes advanced metrics like xG, match team stats, and VAR events.
 
 ---
 
@@ -15,8 +16,8 @@
 
 - **Tournament:** FIFA World Cup 2026
 - **Format:** 48 Teams
-- **Current Stage:** Quarter-finals
-- **Matches Completed:** 96
+- **Current Stage:** Final (Completed)
+- **Matches Completed:** 104
 - **Updated After:** Every Completed Match
 - **Validation:** Relational integrity verified before every release
 
@@ -64,30 +65,35 @@ The FIFA World Cup 2026 Dataset has started gaining traction within the data sci
 
 ## 🤖 ML-Ready Match Prediction Dataset
 
-Skip the tedious feature engineering. This repository includes `match_prediction_features.csv`, a dataset engineered specifically for sports analytics and machine learning:
+Skip tedious feature engineering. This repository provides pre-engineered machine learning matrices:
+- **`match_prediction_features_X.csv`**: Pre-match feature matrix (60 input columns: ELO, FIFA ranks, squad values, rolling xG, rest days, referee cards). Zero target leakage!
+- **`match_prediction_targets_y.csv`**: Match outcomes (`home_score`, `away_score`, `home_xg`, `away_xg`, `result_type`, `match_result`).
+- **`match_prediction_features.csv`**: Merged convenience dataset.
 
 ```python
 import pandas as pd
 from xgboost import XGBClassifier
 
-# Load dataset
-df = pd.read_csv("match_prediction_features.csv")
+# Load isolated features (X) and targets (y)
+X = pd.read_csv("match_prediction_features_X.csv")
+y = pd.read_csv("match_prediction_targets_y.csv")
 
-# Train on completed matches (1 to 100), predict upcoming (101+)
-train_df = df[df["match_id"] <= 100]
-predict_df = df[df["match_id"] > 100]
+# Train on Group Stage matches (1 to 72), evaluate on Knockout Stage (73 to 104)
+train_mask = X["match_id"] <= 72
+test_mask = X["match_id"] > 72
 
-# Features: Elo differences, Squad value ratio, Rolling form xG
-features = ["home_elo", "away_elo", "home_fifa_rank", "away_fifa_rank", 
-            "home_squad_total_value_eur", "home_prev_avg_xg_scored", "away_prev_avg_xg_scored"]
+feature_cols = [c for c in X.columns if c not in ["match_id", "date", "kickoff_time_utc"]]
 
-# Fit XGBoost Classifier to predict match result ('H', 'D', 'A')
+X_train, y_train = X.loc[train_mask, feature_cols], y.loc[train_mask, "match_result"]
+X_test, y_test = X.loc[test_mask, feature_cols], y.loc[test_mask, "match_result"]
+
+# Fit XGBoost Classifier
 clf = XGBClassifier()
-clf.fit(train_df[features], train_df["match_result"])
+clf.fit(X_train, y_train)
 
-# Predict upcoming knockout stages (Semi-Finals & Final)
-predictions = clf.predict(predict_df[features])
-print("Forecasted outcomes:", predictions)
+# Evaluate predictions on Knockout Stage
+accuracy = clf.score(X_test, y_test)
+print(f"Knockout Stage Outcome Accuracy: {accuracy * 100:.1f}%")
 ```
 
 ---
@@ -254,9 +260,16 @@ erDiagram
 ## 🛠️ Installation & Usage
 
 To generate the initial CSV dataset or regenerate it back to its default start state:
-```bash
+
 python generate_dataset.py
-```
+
+> **Note (this fork):** `parsed_players.json` — required by this script but not
+> tracked upstream — has been restored from git history (commit `b3a31fa8`) so
+> the script runs without crashing. It predates several later corrections to
+> `squads_and_players.csv` (authentic Transfermarkt market values, added
+> birth-date/height/goals fields). A full regeneration from this file will
+> overwrite current data with that stale snapshot — fine for testing script
+> logic, not recommended as a source of authoritative output.
 
 ### Daily Match Updates
 As matches conclude every day, you can update the datasets interactively. The script will guide you step-by-step to record final scores, xG, and select players for goals, cards, and VAR reviews:
@@ -269,6 +282,12 @@ For researchers and SQL query design, you can package all normalized CSV files i
 ```bash
 python generate_sqlite.py
 ```
+> **Note:** Running this regenerates the `.db` binary, which Git will then flag as
+> locally modified. To avoid accidentally staging/pushing the rebuilt binary:
+> ```bash
+> git update-index --assume-unchanged sqlite_fifa_world_cup_2026.db
+> ```
+> Reverse later with: `git update-index --no-assume-unchanged sqlite_fifa_world_cup_2026.db`
 
 ---
 
@@ -277,11 +296,14 @@ python generate_sqlite.py
 If you use this dataset in your research, publications, or projects, please cite it using the academic metadata provided in [CITATION.cff](file:///c:/Users/ASUS/.gemini/antigravity/scratch/fifa-wc2026-dataset/CITATION.cff) or using the format below:
 
 ```bibtex
-@dataset{fifa_world_cup_2026,
-  author = {MD Mominul Islam},
-  title = {FIFA World Cup 2026 Dataset- Live & Updated Stats},
-  year = {2026},
-  publisher = {Kaggle}
+@dataset{fifa_world_cup_2026_master_dataset,
+  author    = {MD Mominul Islam},
+  title     = {The FIFA World Cup 2026 Master Dataset: A Normalized 3NF Relational Benchmark of the Expanded 48-Team International Football Tournament},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {1.0.0},
+  doi       = {10.5281/zenodo.21592427},
+  url       = {https://doi.org/10.5281/zenodo.21592427}
 }
 ```
 
@@ -299,14 +321,16 @@ Explore the interactive database documentation, prediction guides, and sports an
 ---
 
 ## 🎓 Applied Data Engineering & Reporting
-This fork includes an applied portfolio extension inspired by the **[Reporting in SQL](https://datacamp.com)** curriculum on DataCamp. Custom window functions, analytical partitions, and dynamic dashboards have been compiled inside `linkedin_post.md` and `generate_dashboard_report.py`.
+This fork includes an applied portfolio extension inspired by the [Reporting in SQL](https://datacamp.com)
+curriculum on DataCamp — window functions, partitioned rankings, CTEs, and a reconciliation
+test suite that caught real data-staleness issues in the underlying tables.
 
+📂 **[portfolio/sql_reporting/](portfolio/sql_reporting/)**
+- `queries/` — standalone `.sql` files for each analytical view
+- `tests/` — pytest suite validating query correctness and cross-checking data sources
+- `generate_dashboard_report.py` — runs all views, generates the chart below
+- `linkedin_post.md` — the write-up
 
-### ⚙️ Local Git Configuration (Handling Binary Modifictions)
-Since running `generate_sqlite.py` completely rebuilds the internal SQLite binary logging metrics, Git will flag the `.db` file as locally modified. To prevent accidentally staging and pushing heavy database binaries to GitHub, execute the following optimization command in your terminal:
-
-```bash
-git update-index --assume-unchanged sqlite_fifa_world_cup_2026.db
-```
-
-*To reverse this setting later and allow tracking again, run: `git update-index --no-assume-unchanged sqlite_fifa_world_cup_2026.db`*
+<p align="center">
+    <img src="portfolio/sql_reporting/world_cup_goals_dashboard.png" width="95%" alt="Regional Goals Share Dashboard">
+</p>
