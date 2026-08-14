@@ -285,9 +285,11 @@ if os.path.exists(json_path):
         parsed_players_data = json.load(f)
 else:
     raise FileNotFoundError(
-        "parsed_players.json not found — required to regenerate player rosters. "
-        "This file isn't tracked in git; see README/scratch/ for how to produce it, "
-        "or avoid running generate_dataset.py from scratch."
+        "parsed_players.json not found. This file was tracked in the upstream "
+        "repo until commit aac49a3b (2026-07-09) untracked it. If you're working "
+        "from this fork, it should already be restored — check .gitignore. "
+        "Otherwise, retrieve it from git history: "
+        "git show b3a31fa8fcc3dfdc0d11ab5d8d160a860bd79304:parsed_players.json"
     )
 
 # Group parsed players by team_id
